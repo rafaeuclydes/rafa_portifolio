@@ -86,4 +86,13 @@
   .about__description {
     border: none;
   }
+
+  .about__description h2,
+  .about__skills h2 {
+    font-size: 22px;
+  }
+
+  .about__description p {
+    font-size: 16px;
+  }
 }

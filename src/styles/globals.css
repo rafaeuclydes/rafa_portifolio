@@ -26,4 +26,9 @@ body {
       transparent 22%
     ),
     var(--fundo);
+  overflow-x: clip;
+}
+
+.conteudo {
+  padding-inline: 10px;
 }

@@ -32,10 +32,12 @@ function App() {
   return (
     <>
       <Header tema={tema} alterarTema={alterarTema} />
-      <Hero />
-      <About />
-      <Projects />
-      <Contact />
+      <main className="conteudo">
+        <Hero />
+        <About />
+        <Projects />
+        <Contact />
+      </main>
       <Footer />
     </>
   );

@@ -4,7 +4,7 @@
   background-color: var(--fundo-secao);
   align-items: center;
   padding: 13px;
-  margin: 8px;
+  margin: 0 0 8px 0;
   border-radius: 15px;
   border: 1.5px solid var(--bordas);
 }
@@ -34,4 +34,21 @@
 .rodape__icone {
   font-size: 30px;
   color: var(--cor-textos-secundarios);
+}
+
+@media (max-width: 768px) {
+  .rodape {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+
+  .rodape__id {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .rodape__contatos {
+    gap: 25px;
+  }
 }
