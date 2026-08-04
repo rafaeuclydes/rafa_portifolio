@@ -75,3 +75,15 @@
 .skill__icone {
   font-size: 22px;
 }
+
+@media (max-width: 768px) {
+  .about {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .about__description {
+    border: none;
+  }
+}
