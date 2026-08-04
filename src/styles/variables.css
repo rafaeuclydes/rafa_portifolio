@@ -10,6 +10,7 @@
   --hover: #7c3aed;
   --secundaria: #6d8cff;
   --destaque: #b794ff;
+  --espaco-lateral: 20px;
 }
 
 [data-theme="dark"] {

@@ -57,7 +57,21 @@
 
 .projects__cards {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   margin: 5px;
   gap: 20px;
+}
+
+@media (max-width: 768px) {
+  .projects__principal p {
+    font-size: 14px;
+  }
+
+  .projects__principal h2 {
+    font-size: 24px;
+  }
+
+  .projects__principal a {
+    font-size: 13px;
+  }
 }
