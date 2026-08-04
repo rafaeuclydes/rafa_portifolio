@@ -1,0 +1,60 @@
+.cabecalho {
+  display: flex;
+  justify-content: space-between;
+  background-color: var(--fundo-secao);
+  align-items: center;
+  padding: 13px;
+  margin: 8px;
+  border-radius: 15px;
+  border: 1.5px solid var(--bordas);
+  position: sticky;
+  top: 5px;
+  z-index: 1000;
+}
+
+.cabecalho_id {
+  display: flex;
+  justify-content: space-between;
+  gap: 25px;
+  align-items: center;
+}
+
+.cabecalho_id p {
+  font-weight: bold;
+  font-size: 16px;
+  color: var(--cor-titulos);
+}
+
+.cabecalho_id a {
+  text-decoration: none;
+}
+
+.cabecalho__logo {
+  width: 60px;
+}
+
+.cabecalho__menu {
+  display: flex;
+  gap: 50px;
+  font-weight: bold;
+}
+
+.cabecalho__menu a {
+  text-decoration: none;
+  color: var(--cor-titulos);
+}
+
+.cabecalho__btn {
+  padding: 2px 10px;
+  border-radius: 30px;
+  border: 2px solid transparent;
+  background:
+    linear-gradient(var(--fundo), var(--fundo)) padding-box,
+    linear-gradient(90deg, var(--primaria), var(--secundaria)) border-box;
+  cursor: pointer;
+}
+
+.cabecalho__icone {
+  font-size: 18px;
+  color: var(--primaria);
+}

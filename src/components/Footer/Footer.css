@@ -1,0 +1,37 @@
+.rodape {
+  display: flex;
+  justify-content: space-between;
+  background-color: var(--fundo-secao);
+  align-items: center;
+  padding: 13px;
+  margin: 8px;
+  border-radius: 15px;
+  border: 1.5px solid var(--bordas);
+}
+
+.rodape__id {
+  display: flex;
+  justify-content: space-between;
+  gap: 25px;
+  align-items: center;
+}
+
+.rodape__id p {
+  font-weight: bold;
+  font-size: 14px;
+  color: var(--cor-textos-secundarios);
+}
+
+.rodape__logo {
+  width: 50px;
+}
+
+.rodape__contatos {
+  display: flex;
+  gap: 40px;
+}
+
+.rodape__icone {
+  font-size: 30px;
+  color: var(--cor-textos-secundarios);
+}

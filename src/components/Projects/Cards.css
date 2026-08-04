@@ -1,0 +1,90 @@
+.projects__card {
+  width: 100%;
+  max-width: 350px;
+  border: 1px solid var(--bordas);
+  padding: 20px;
+  margin: 0 auto;
+  border-radius: 10px;
+  background-color: var(--cards);
+  box-shadow: 1px 1px 2px 1px var(--secundaria);
+}
+
+.card__imagem {
+  position: relative;
+}
+
+.card__imagem img {
+  display: block;
+  width: 100%;
+  border-radius: 10px;
+}
+
+.card__icone {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  border-radius: 50px;
+  position: absolute;
+  right: 16px;
+  bottom: -25px;
+}
+
+.icone {
+  font-size: 45px;
+  color: var(--hover);
+}
+
+.card__texto h2 {
+  color: var(--cor-textos);
+  margin: 20px 0 10px;
+  font-size: 20px;
+}
+
+.card__texto p {
+  color: var(--cor-textos);
+  height: 145px;
+  text-align: justify;
+}
+
+.card__tecnologias {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.card__tecnologias span {
+  border: 1px solid var(--bordas);
+  border-radius: 10px;
+  padding: 5px 8px;
+  color: var(--cor-textos);
+  font-weight: bold;
+  margin: 10px 0;
+  box-shadow: 1px 1px 2px 1px var(--bordas);
+}
+
+.card__footer {
+  display: flex;
+  align-items: center;
+  gap: 70px;
+  margin-top: 15px;
+}
+
+.card__footer a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--cor-titulos);
+  background: none;
+  gap: 10px;
+  padding: 5px 7px;
+  border: none;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.icone__card {
+  font-size: 25px;
+}
