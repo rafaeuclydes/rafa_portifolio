@@ -85,3 +85,10 @@ export const projetos = [
       "https://github.com/rafaeuclydes/analises_R/blob/main/analisesdoc_29jun23.R",
   },
 ];
+
+export const linksHeader = [
+  { nome: "Sobre", destino: "#about" },
+  { nome: "Projetos", destino: "#project" },
+  { nome: "Skills", destino: "#skill" },
+  { nome: "Contato", destino: "#contact" },
+];
