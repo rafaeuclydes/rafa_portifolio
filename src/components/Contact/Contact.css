@@ -94,3 +94,33 @@
   font-size: 16px;
   color: var(--cor-textos-secundarios);
 }
+
+@media (max-width: 768px) {
+  .contatos {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .enfeite {
+    width: 100%;
+    height: auto;
+    align-items: stretch;
+    margin-left: 0;
+    padding: 25px 20px;
+  }
+
+  .contatos__links {
+    width: 100%;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .contatos__links a {
+    width: 100%;
+  }
+
+  .contatos__imagem {
+    gap: 10px;
+  }
+}
