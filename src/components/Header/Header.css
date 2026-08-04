@@ -33,6 +33,10 @@
   width: 60px;
 }
 
+.hamburger {
+  display: none;
+}
+
 .cabecalho__menu {
   display: flex;
   gap: 50px;
@@ -57,4 +61,47 @@
 .cabecalho__icone {
   font-size: 18px;
   color: var(--primaria);
+}
+
+.cabecalho__acoes {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+.menu__icone {
+  margin-top: 8px;
+  font-size: 35px;
+}
+
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+    background: none;
+    border: none;
+    font-size: 30px;
+    color: var(--cor-titulos);
+    cursor: pointer;
+  }
+
+  .cabecalho__menu {
+    display: none;
+  }
+
+  .cabecalho__menu.ativo {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    padding: 20px;
+    border-radius: 15px;
+    background: var(--fundo-secao);
+    width: 100%;
+    max-width: 200px;
+    text-align: center;
+    cursor: pointer;
+    border: 1px solid var(--bordas);
+    box-shadow: 1px 1px 2px 1px var(--bordas);
+  }
 }
