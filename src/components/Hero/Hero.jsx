@@ -14,7 +14,9 @@ function Hero() {
         <h1>
           Rafael <span className="hero--sobrenome">Euclydes</span>
         </h1>
-        <h2>Desenvolvedor em formação |</h2>
+        <h2>
+          Desenvolvedor em formação <span className="pipe">|</span>
+        </h2>
 
         <p>
           Da Biologia para o Software. <br /> Transformando curiosidade em
