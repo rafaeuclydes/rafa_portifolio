@@ -15,7 +15,7 @@ function Contact() {
       <div className="contatos__links">
         <div className="enfeite">
           <a
-            href="https://wa.me/5541997689767?text=Olá%20Rafael!%20Vi%20seu%20portfólio%20e%20gostaria%20de%20conversar"
+            href="https://wa.me/5541997689767?text=Olá!%20Vi%20seu%20portfólio%20e%20gostaria%20de%20conversar"
             target="_blank"
             rel="noopener noreferrer"
           >
